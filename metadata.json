@@ -1,0 +1,5 @@
+{
+  "name": "SmashCounter",
+  "description": "A professional-grade badminton scorekeeper with match history, undo functionality, and AI-powered match analysis.",
+  "requestFramePermissions": []
+}
